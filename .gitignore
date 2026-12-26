@@ -1,0 +1,8 @@
+/target/
+/showcase/
+/examples/
+/tools/
+/plugins/*
+!/plugins/core/
+!/plugins/README.md
+/push.nu

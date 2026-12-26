@@ -1,0 +1,3 @@
+Material Icons Round (material-icons-round.otf) - Apache License 2.0 (Apache-2.0.txt), Google.
+  https://fonts.google.com/icons (this file is the one the uosc project ships,
+  https://github.com/tomasklaen/uosc)

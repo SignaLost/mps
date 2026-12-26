@@ -1,0 +1,3 @@
+# (Luau's own release build has no assertions; its crate leaves them in, and they cost the plugins a sixth of their time while mps starts)
+[env]
+LUAU_CXXFLAGS = "-DNDEBUG"

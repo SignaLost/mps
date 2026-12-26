@@ -1,0 +1,14 @@
+name        = "core"
+version     = "0.1.0"
+description = "Keys, window and a basic control bar"
+icon        = "play_circle"
+# require("core:menu"): its lists of tracks, chapters, speeds; "core:now": properties as last told; "core:times": times as
+# words; "core:claims": what's asked for as long as it's needed; "core:seek_drag": seeking by dragging; "core:steps": long work a
+# little at a time; "core:kinds": whether a file is video or audio
+exports     = { menu = "menu.lists", now = "shared.now", times = "shared.times", claims = "shared.claims", seek_drag = "shared.seek_drag", steps = "shared.steps", kinds = "shared.kinds" }
+
+[permissions]
+open_apps = true    # Show in Folder
+
+[dependencies]
+mps = "[0.1,0.2)"

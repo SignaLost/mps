@@ -1,0 +1,49 @@
+[package]
+name = "mps"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "mps, a media player shell: a thin Wayland window around mpv, extended by Luau plugins"
+
+[dependencies]
+smithay-client-toolkit = { version = "0.21.1", default-features = false, features = ["xkbcommon"] }
+wayland-client = "0.31.15"
+wayland-backend = { version = "0.3.17", features = ["client_system"] }
+wayland-protocols = { version = "0.32.13", features = ["client", "server", "staging", "unstable"] }
+# (KDE's menu bar)
+wayland-protocols-plasma = { version = "0.3.12", features = ["client"] }
+khronos-egl = { version = "6.0.0", features = ["dynamic"] }
+raw-window-handle = "0.6.2"
+wgpu = { version = "30", features = ["naga-ir"] }
+# (raw Vulkan, for the video frame shared with OpenGL: the same ash as wgpu-hal)
+ash = "0.38"
+# (raw OpenGL, for the window without Vulkan: the same glow as wgpu-hal)
+glow = "0.17"
+wayland-egl = "0.32"
+vello_gpu = "0.5"
+vello_common = "0.5"
+pollster = "1"
+libc = "0.2"
+# (libdbus: libmpv uses it too)
+dbus = "0.9.12"
+mlua = { version = "0.12.3", features = ["luau", "serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+taffy = "0.16"
+skrifa = "0.50"
+harfrust = "0.16"
+memmap2 = "0.9"
+glifo = "0.6"
+unicode-segmentation = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp"] }
+ureq = { version = "3.6", default-features = false, features = ["rustls", "platform-verifier", "gzip"] }
+flate2 = "1"
+wayland-server = "0.31.14"
+rusqlite = { version = "0.37", default-features = false, features = ["hooks", "limits"] }
+
+[build-dependencies]
+cc = "1"
+
+[profile.release]
+lto = "thin"
